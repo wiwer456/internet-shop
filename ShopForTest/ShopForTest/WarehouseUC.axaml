@@ -1,0 +1,46 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="ShopForTest.WarehouseUC"
+             x:CompileBindings="False"
+             >
+
+    <Grid RowDefinitions="Auto,*,Auto,Auto" Margin="10">
+
+        <StackPanel Orientation="Horizontal" Grid.Row="0" Spacing="10">
+            <ItemsControl x:Name="WarehouseRadios" ItemsSource="{Binding Warehouses}">
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <RadioButton Content="{Binding Name}" 
+                                     GroupName="WarehousesGroup"
+                                     Tag="{Binding}"
+                                     Checked="Warehouse_Checked"/>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </StackPanel>
+
+        <ListBox x:Name="ProductsList"
+                 Grid.Row="1"
+                 ItemsSource="{Binding Products}"
+                 Background="#bdb77d"
+                 SelectionChanged="Product_Selected">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal" Spacing="10">
+                        <TextBlock Text="{Binding ProductName}" Width="200"/>
+                        <TextBlock Text="{Binding Quantity}" Width="50"/>
+                    </StackPanel>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Spacing="5">
+            <TextBlock Text="Товар:" VerticalAlignment="Center"/>
+            <TextBlock x:Name="SelectedProductName" Width="200"/>
+            <TextBlock Text="Количество:" VerticalAlignment="Center"/>
+            <TextBox x:Name="QuantityBox" Width="50"/>
+            <Button Content="Сохранить" Click="Save_Click"/>
+        </StackPanel>
+
+    </Grid>
+</UserControl>

@@ -1,0 +1,62 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:models="clr-namespace:ShopClassLibrary.Models;assembly=ShopClassLibrary"
+             x:Class="ShopForTest.CartUC"
+             x:CompileBindings="False">
+
+    <Grid RowDefinitions="Auto,*,Auto">
+
+        <TextBlock Text="Корзина"
+                   FontSize="20"
+                   FontWeight="Bold"
+                   Margin="10"/>
+
+        <ListBox x:Name="CartList"
+                 Grid.Row="1"
+                 Margin="10"
+                 Background="#bdb77d">
+
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <Border BorderBrush="Black"
+                            BorderThickness="1"
+                            Margin="3"
+                            Padding="5">
+
+                        <Grid ColumnDefinitions="*,Auto,Auto">
+
+                            <StackPanel>
+                                <TextBlock Text="{Binding Name}"
+                                           FontWeight="Bold"/>
+                                <TextBlock Text="{Binding Price, StringFormat='{}{0} ₽'}"/>
+                            </StackPanel>
+
+                            <Button Grid.Column="1"
+                                    Margin="10,0,0,0"
+                                    Content="Удалить"
+                                    Tag="{Binding}"
+                                    Click="Remove_Click"/>
+
+                        </Grid>
+
+                    </Border>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+
+        </ListBox>
+
+        <StackPanel Grid.Row="2">
+
+            <TextBlock x:Name="TotalText"
+                       Margin="10"
+                       FontWeight="Bold"/>
+
+            <Button Content="Оформить заказ"
+                    Margin="10"
+                    Click="MakeOrder_Click"/>
+
+        </StackPanel>
+
+    </Grid>
+
+</UserControl>

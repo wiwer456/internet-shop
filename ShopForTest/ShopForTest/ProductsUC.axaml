@@ -1,0 +1,125 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="ShopForTest.ProductsUC"
+             x:CompileBindings="False">
+
+    <Grid RowDefinitions="Auto,*">
+
+        <StackPanel Orientation="Horizontal"
+                    Margin="10"
+                    Spacing="10">
+
+            <TextBox x:Name="SearchBox"
+                     Width="220"
+                     Watermark="Поиск"
+                     TextChanged="SearchBox_TextChanged"/>
+
+            <ComboBox x:Name="SortBox"
+                      Width="180"
+                      SelectionChanged="SortBox_SelectionChanged">
+
+                <ComboBoxItem Content="Без сортировки"/>
+                <ComboBoxItem Content="Цена ↑"/>
+                <ComboBoxItem Content="Цена ↓"/>
+                <ComboBoxItem Content="Название"/>
+
+            </ComboBox>
+
+            <CheckBox x:Name="FavoriteOnlyBox"
+                      Content="Избранное"
+                      Checked="FavoriteOnlyBox_Checked"
+                      Unchecked="FavoriteOnlyBox_Unchecked"/>
+
+        </StackPanel>
+
+        <ScrollViewer Grid.Row="1">
+
+            <ItemsControl x:Name="ProductsList">
+
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel/>
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+
+                        <Border Background="#bdb77d"
+                                Width="225"
+                                Margin="10"
+                                Padding="10"
+                                CornerRadius="10">
+
+                            <Grid RowDefinitions="120,Auto,Auto,Auto,Auto">
+
+                                <Border Grid.Row="0"
+                                        Background="Gray"
+                                        PointerPressed="Image_Click"
+                                        Tag="{Binding}"/>
+
+                                <TextBlock Grid.Row="1"
+                                           Text="{Binding Product.Name}"
+                                           FontWeight="Bold"
+                                           Margin="0,5,0,0"
+                                           TextWrapping="Wrap"/>
+
+                                <TextBlock Grid.Row="2"
+                                           Text="{Binding Product.Price, StringFormat='{}{0} ₽'}"
+                                           Margin="0,5,0,0"/>
+
+                                <StackPanel Grid.Row="3"
+                                            Margin="0,5,0,0"
+                                            Orientation="Horizontal">
+
+                                    <Button Content="В корзину"
+                                            Click="ShowCartEditor_Click"
+                                            Tag="{Binding}"/>
+
+                                    <StackPanel Orientation="Horizontal"
+                                                Spacing="5"
+                                                x:Name="addPanel"
+                                                IsVisible="False">
+
+                                        <Button Content="-"
+                                                Width="25"
+                                                Click="Minus_Click"
+                                                Tag="{Binding}"/>
+
+                                        <TextBox Width="40"
+                                                 Text="{Binding Quantity}"/>
+
+                                        <Button Content="+"
+                                                Width="25"
+                                                Click="Plus_Click"
+                                                Tag="{Binding}"/>
+
+                                        <Button Content="OK"
+                                                Width="40"
+                                                Click="ConfirmCart_Click"
+                                                Tag="{Binding}"/>
+
+                                    </StackPanel>
+
+                                <Button Grid.Row="4"
+                                        Name="ToFavoriteBtn"
+                                        Content="{Binding FavoriteIcon}"
+                                        Click="Favorite_Click"
+                                        Tag="{Binding}"/>
+
+                                </StackPanel>
+
+                            </Grid>
+
+                        </Border>
+
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+
+            </ItemsControl>
+
+        </ScrollViewer>
+
+    </Grid>
+
+</UserControl>

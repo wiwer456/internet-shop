@@ -1,0 +1,65 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="ShopForTest.ProfileUC">
+
+    <Grid Background="#e6d7c4">
+
+        <Border Background="#bdb77d"
+                CornerRadius="15"
+                Margin="80"
+                Padding="20">
+
+            <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,*"
+                  ColumnDefinitions="150,*"
+                  RowSpacing="10"
+                  ColumnSpacing="10">
+
+                <TextBlock Grid.Row="0"
+                           Grid.ColumnSpan="2"
+                           Text="Профиль"
+                           FontSize="28"
+                           FontWeight="Bold"
+                           HorizontalAlignment="Center"/>
+                <TextBlock Grid.Row="2"
+                           Text="Имя:"
+                           VerticalAlignment="Center"/>
+                <TextBox x:Name="NameBox"
+                         Grid.Row="2"
+                         Grid.Column="1"/>
+                <TextBlock Grid.Row="3"
+                           Text="Email:"
+                           VerticalAlignment="Center"/>
+                <TextBox x:Name="EmailBox"
+                         Grid.Row="3"
+                         Grid.Column="1"/>
+                <TextBlock Grid.Row="4"
+                           Text="Пароль:"
+                           VerticalAlignment="Center"/>
+                <TextBox x:Name="PasswordBox"
+                         Grid.Row="4"
+                         Grid.Column="1"/>
+                <StackPanel Grid.Row="6"
+                            Grid.ColumnSpan="2"
+                            Orientation="Horizontal"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Bottom"
+                            Spacing="10"
+                            Margin="0,20,0,0">
+
+                    <Button Content="Сохранить"
+                            Width="130"
+                            Click="Save_Click"/>
+
+                    <Button Content="Сбросить"
+                            Width="130"
+                            Click="Reload_Click"/>
+
+                </StackPanel>
+
+            </Grid>
+
+        </Border>
+
+    </Grid>
+
+</UserControl>

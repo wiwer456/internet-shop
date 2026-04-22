@@ -1,0 +1,14 @@
+C:\Users\Admin\source\repos\ShopClassLibrary\ShopClassLibrary\bin\Debug\net8.0\ShopClassLibrary.deps.json
+C:\Users\Admin\source\repos\ShopClassLibrary\ShopClassLibrary\bin\Debug\net8.0\ShopClassLibrary.runtimeconfig.json
+C:\Users\Admin\source\repos\ShopClassLibrary\ShopClassLibrary\bin\Debug\net8.0\ShopClassLibrary.dll
+C:\Users\Admin\source\repos\ShopClassLibrary\ShopClassLibrary\bin\Debug\net8.0\ShopClassLibrary.pdb
+C:\Users\Admin\source\repos\ShopClassLibrary\ShopClassLibrary\obj\Debug\net8.0\ShopClassLibrary.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\ShopClassLibrary\ShopClassLibrary\obj\Debug\net8.0\ShopClassLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\ShopClassLibrary\ShopClassLibrary\obj\Debug\net8.0\ShopClassLibrary.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\ShopClassLibrary\ShopClassLibrary\obj\Debug\net8.0\ShopClassLibrary.AssemblyInfo.cs
+C:\Users\Admin\source\repos\ShopClassLibrary\ShopClassLibrary\obj\Debug\net8.0\ShopClassLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\ShopClassLibrary\ShopClassLibrary\obj\Debug\net8.0\ShopClassLibrary.dll
+C:\Users\Admin\source\repos\ShopClassLibrary\ShopClassLibrary\obj\Debug\net8.0\refint\ShopClassLibrary.dll
+C:\Users\Admin\source\repos\ShopClassLibrary\ShopClassLibrary\obj\Debug\net8.0\ShopClassLibrary.pdb
+C:\Users\Admin\source\repos\ShopClassLibrary\ShopClassLibrary\obj\Debug\net8.0\ShopClassLibrary.genruntimeconfig.cache
+C:\Users\Admin\source\repos\ShopClassLibrary\ShopClassLibrary\obj\Debug\net8.0\ref\ShopClassLibrary.dll

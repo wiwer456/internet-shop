@@ -1,0 +1,102 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="ShopForTest.addProductUC"
+             x:CompileBindings="False">
+
+    <ScrollViewer>
+        <StackPanel Margin="15" Spacing="10">
+
+            <TextBlock Text="Создание товара"
+                       FontSize="22"
+                       FontWeight="Bold"/>
+
+            <TextBox x:Name="NameBox" Watermark="Название товара"/>
+            <TextBox x:Name="PriceBox" Watermark="Цена"/>
+            <TextBox x:Name="DescriptionBox"
+                     Height="80"
+                     AcceptsReturn="True"
+                     Watermark="Описание"/>
+
+            <StackPanel Orientation="Horizontal" Spacing="5">
+                <ComboBox x:Name="CategoryBox"
+                          Width="220"
+                          DisplayMemberBinding="{Binding CategoryName}"/>
+
+                <TextBox x:Name="NewCategoryBox"
+                         Width="180"
+                         Watermark="Новая категория"
+                         Margin="20,0,0,0"/>
+
+                <Button Content="+"
+                        Width="35"
+                        Click="AddCategory_Click"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Spacing="5">
+                <ComboBox x:Name="BrandBox"
+                          Width="220"
+                          DisplayMemberBinding="{Binding BrandName}"/>
+
+                <TextBox x:Name="NewBrandBox"
+                         Width="180"
+                         Watermark="Новый бренд"
+                         Margin="20,0,0,0"/>
+
+                <Button Content="+"
+                        Width="35"
+                        Click="AddBrand_Click"/>
+            </StackPanel>
+
+            <TextBox x:Name="ImageBox"
+                     Watermark="Путь к изображению"/>
+
+            <Border BorderBrush="Gray"
+                    BorderThickness="1"
+                    Padding="10">
+
+                <StackPanel Spacing="8">
+
+                    <TextBlock Text="Атрибуты"
+                               FontWeight="Bold"/>
+
+                    <StackPanel Orientation="Horizontal" Spacing="5">
+
+                        <TextBox x:Name="NewAttributeBox"
+                                 Width="180"
+                                 Watermark="Новый атрибут"/>
+
+                        <Button Content="+"
+                                Width="35"
+                                Click="AddAttribute_Click"/>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" Spacing="5">
+                         <ComboBox x:Name="AttributeBox"
+                                  Width="220"
+                                  DisplayMemberBinding="{Binding AttributeName}"/>
+                        <TextBox x:Name="AttributeValueBox"
+                                 Width="250"
+                                 Watermark="Значение"/>
+
+                        <Button Content="Добавить атрибут"
+                                Click="AddAttrToList_Click"/>
+                    </StackPanel>
+
+                    <ListBox x:Name="AttributesList"
+                             Height="120"/>
+
+                </StackPanel>
+
+            </Border>
+
+            <Button Content="Создать товар"
+                    Height="40"
+                    Click="Create_Click"/>
+
+            <TextBlock x:Name="ResultText"
+                       FontWeight="Bold"/>
+
+        </StackPanel>
+    </ScrollViewer>
+
+</UserControl>

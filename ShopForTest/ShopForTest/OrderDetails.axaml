@@ -1,0 +1,55 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="ShopForTest.OrderDetails"
+        Width="550"
+        Height="400"
+        Title="OrderDetails"
+        x:CompileBindings="False"
+        RequestedThemeVariant="Light"
+        Background="#e6d7c4">
+
+    <Grid RowDefinitions="Auto,Auto,*">
+
+        <TextBlock x:Name="OrderInfo"
+                   Margin="10"
+                   FontWeight="Bold"
+                   FontSize="18"/>
+
+        <TextBlock x:Name="OrderStatus"
+                   Grid.Row="1"
+                   Margin="10"/>
+
+        <ListBox x:Name="ItemsList"
+                 Grid.Row="2"
+                 Margin="10"
+                 Background="#bdb77d">
+
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <Border BorderBrush="Black"
+                            BorderThickness="1"
+                            Margin="3"
+                            Padding="5">
+
+                        <Grid ColumnDefinitions="*,Auto,Auto">
+
+                            <TextBlock Text="{Binding Product.Name}"/>
+
+                            <TextBlock Grid.Column="1"
+                                       Text="{Binding Quantity, StringFormat='{}{0} шт.   '}"
+                                       Margin="10,0"/>
+
+                            <TextBlock Grid.Column="2"
+                                       Text="{Binding Price, StringFormat='{}{0} ₽'}"/>
+
+                        </Grid>
+
+                    </Border>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+
+        </ListBox>
+
+    </Grid>
+
+</Window>

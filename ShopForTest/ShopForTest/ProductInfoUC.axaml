@@ -1,0 +1,67 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="ShopForTest.ProductInfoUC"
+             Background="#e6d7c4">
+
+    <ScrollViewer>
+        <Grid RowDefinitions="Auto,*" Margin="10">
+
+            <Grid ColumnDefinitions="220,*">
+
+                <Border Width="200"
+                        Height="200"
+                        Background="Gray">
+
+                    <Image x:Name="ProductImage"
+                           Stretch="UniformToFill"/>
+                </Border>
+
+                <StackPanel Grid.Column="1"
+                            Margin="20,0,0,0"
+                            Spacing="10">
+
+                    <TextBlock x:Name="ProductName"
+                               FontSize="22"
+                               FontWeight="Bold"/>
+
+                    <TextBlock x:Name="ProductPrice"
+                               FontSize="18"
+                               Foreground="Green"/>
+
+                    <TextBlock Text="Описание:"
+                               FontWeight="Bold"/>
+
+                    <TextBlock x:Name="ProductDescription"
+                               TextWrapping="Wrap"/>
+
+                    <TextBlock Text="Характеристики:"
+                               FontWeight="Bold"
+                               Margin="0,10,0,0"/>
+
+                    <ItemsControl x:Name="AttributesList">
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <TextBlock Text="{Binding}"/>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+
+                </StackPanel>
+            </Grid>
+
+            <StackPanel Grid.Row="1"
+                        Margin="0,20,0,0">
+
+                <TextBlock Text="Отзывы"
+                           FontSize="20"
+                           FontWeight="Bold"
+                           Margin="0,0,0,10"/>
+
+                <ContentControl x:Name="ReviewsGR"/>
+
+            </StackPanel>
+
+        </Grid>
+    </ScrollViewer>
+
+</UserControl>

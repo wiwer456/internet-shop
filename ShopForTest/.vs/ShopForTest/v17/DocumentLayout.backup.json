@@ -1,0 +1,354 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\menu.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\menu.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\menu.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\menu.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\productsuc.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\productsuc.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\productsuc.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\productsuc.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\ordersuc.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\ordersuc.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\ordersuc.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\ordersuc.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\reviewuc.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\reviewuc.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\reviewuc.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\reviewuc.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\warehouseuc.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\warehouseuc.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\warehouseuc.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\warehouseuc.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\productinfouc.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\productinfouc.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\productinfouc.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\productinfouc.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\profileuc.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\profileuc.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\profileuc.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\profileuc.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\cartuc.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\cartuc.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\cartuc.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\cartuc.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\orderdetails.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\orderdetails.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\orderdetails.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\orderdetails.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\addproductuc.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\addproductuc.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|c:\\users\\admin\\source\\repos\\shopfortest\\shopfortest\\addproductuc.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{7D7E4CB9-0949-445B-8E55-7D636E591B82}|ShopForTest\\ShopForTest.csproj|solutionrelative:shopfortest\\addproductuc.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 155,
+          "SelectedChildIndex": 22,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "addProductUC.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\addProductUC.axaml",
+              "RelativeDocumentMoniker": "ShopForTest\\addProductUC.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\addProductUC.axaml",
+              "RelativeToolTip": "ShopForTest\\addProductUC.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-15T21:08:59.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "addProductUC.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\addProductUC.axaml.cs",
+              "RelativeDocumentMoniker": "ShopForTest\\addProductUC.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\addProductUC.axaml.cs",
+              "RelativeToolTip": "ShopForTest\\addProductUC.axaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvyMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T21:08:57.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrderDetails.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\OrderDetails.axaml",
+              "RelativeDocumentMoniker": "ShopForTest\\OrderDetails.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\OrderDetails.axaml",
+              "RelativeToolTip": "ShopForTest\\OrderDetails.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-15T19:59:34.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderDetails.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\OrderDetails.axaml.cs",
+              "RelativeDocumentMoniker": "ShopForTest\\OrderDetails.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\OrderDetails.axaml.cs",
+              "RelativeToolTip": "ShopForTest\\OrderDetails.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwCwAAACBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T19:59:33.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CartUC.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\CartUC.axaml",
+              "RelativeDocumentMoniker": "ShopForTest\\CartUC.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\CartUC.axaml",
+              "RelativeToolTip": "ShopForTest\\CartUC.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-15T19:30:24.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CartUC.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\CartUC.axaml.cs",
+              "RelativeDocumentMoniker": "ShopForTest\\CartUC.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\CartUC.axaml.cs",
+              "RelativeToolTip": "ShopForTest\\CartUC.axaml.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T19:30:23.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProfileUC.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\ProfileUC.axaml",
+              "RelativeDocumentMoniker": "ShopForTest\\ProfileUC.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\ProfileUC.axaml",
+              "RelativeToolTip": "ShopForTest\\ProfileUC.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-13T22:06:35.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProfileUC.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\ProfileUC.axaml.cs",
+              "RelativeDocumentMoniker": "ShopForTest\\ProfileUC.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\ProfileUC.axaml.cs",
+              "RelativeToolTip": "ShopForTest\\ProfileUC.axaml.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwEwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T22:06:34.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductInfoUC.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\ProductInfoUC.axaml",
+              "RelativeDocumentMoniker": "ShopForTest\\ProductInfoUC.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\ProductInfoUC.axaml",
+              "RelativeToolTip": "ShopForTest\\ProductInfoUC.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-08T06:07:21.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductInfoUC.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\ProductInfoUC.axaml.cs",
+              "RelativeDocumentMoniker": "ShopForTest\\ProductInfoUC.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\ProductInfoUC.axaml.cs",
+              "RelativeToolTip": "ShopForTest\\ProductInfoUC.axaml.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAAEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T06:07:21.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "ShopForTest\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\MainWindow.axaml",
+              "RelativeToolTip": "ShopForTest\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-01T06:09:28.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WarehouseUC.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\WarehouseUC.axaml",
+              "RelativeDocumentMoniker": "ShopForTest\\WarehouseUC.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\WarehouseUC.axaml",
+              "RelativeToolTip": "ShopForTest\\WarehouseUC.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T19:14:03.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WarehouseUC.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\WarehouseUC.axaml.cs",
+              "RelativeDocumentMoniker": "ShopForTest\\WarehouseUC.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\WarehouseUC.axaml.cs",
+              "RelativeToolTip": "ShopForTest\\WarehouseUC.axaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwDEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T19:14:01.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReviewUC.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\ReviewUC.axaml",
+              "RelativeDocumentMoniker": "ShopForTest\\ReviewUC.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\ReviewUC.axaml",
+              "RelativeToolTip": "ShopForTest\\ReviewUC.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T08:24:26.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReviewUC.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\ReviewUC.axaml.cs",
+              "RelativeDocumentMoniker": "ShopForTest\\ReviewUC.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\ReviewUC.axaml.cs",
+              "RelativeToolTip": "ShopForTest\\ReviewUC.axaml.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAA+wMYAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T08:24:26.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrdersUC.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\OrdersUC.axaml",
+              "RelativeDocumentMoniker": "ShopForTest\\OrdersUC.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\OrdersUC.axaml",
+              "RelativeToolTip": "ShopForTest\\OrdersUC.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T06:07:55.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrdersUC.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\OrdersUC.axaml.cs",
+              "RelativeDocumentMoniker": "ShopForTest\\OrdersUC.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\OrdersUC.axaml.cs",
+              "RelativeToolTip": "ShopForTest\\OrdersUC.axaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T19:19:36.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsUC.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\ProductsUC.axaml",
+              "RelativeDocumentMoniker": "ShopForTest\\ProductsUC.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\ProductsUC.axaml",
+              "RelativeToolTip": "ShopForTest\\ProductsUC.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T18:13:16.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductsUC.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\ProductsUC.axaml.cs",
+              "RelativeDocumentMoniker": "ShopForTest\\ProductsUC.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\ProductsUC.axaml.cs",
+              "RelativeToolTip": "ShopForTest\\ProductsUC.axaml.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAuwHkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T18:13:15.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Menu.axaml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\Menu.axaml",
+              "RelativeDocumentMoniker": "ShopForTest\\Menu.axaml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\Menu.axaml",
+              "RelativeToolTip": "ShopForTest\\Menu.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T09:16:49.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Menu.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\Menu.axaml.cs",
+              "RelativeDocumentMoniker": "ShopForTest\\Menu.axaml.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\ShopForTest\\ShopForTest\\Menu.axaml.cs",
+              "RelativeToolTip": "ShopForTest\\Menu.axaml.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAADwvxUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T09:16:48.595Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

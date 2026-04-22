@@ -1,0 +1,85 @@
+﻿
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="ShopForTest.Menu"
+        RequestedThemeVariant="Light"
+        Title="Menu">
+    <Grid 
+        RowDefinitions="50,*"
+        ColumnDefinitions="*,200">
+
+        <Border Grid.Row="0" Grid.ColumnSpan="2" Background="#78793f">
+            <TextBlock Text="Меню"
+                       Name="userName"
+                       Foreground="White"
+                       FontSize="20"
+                       VerticalAlignment="Center"
+                       Margin="20,0"/>
+        </Border>
+        <Button
+            Grid.Column="1"
+            Content="Профиль"
+            HorizontalAlignment="Right"
+            Name="ProfileBtn"
+            Click="ProfileBtn_Click"/>
+
+        <StackPanel 
+            Grid.Row="1" 
+            Grid.Column="1"
+            Background="#bdb77d">
+
+            <Button
+                Name="ProductsBtn"
+                Content="Товары" 
+                Height="40"
+                HorizontalAlignment="Stretch"
+                Click="ProductsBtn_Click"/>
+            <Button
+                Name="CartBtn"
+                Click="CartBtn_Click"
+                Content="Корзина" 
+                Height="40"
+                HorizontalAlignment="Stretch"/>
+            <Button
+                Name="OrdersBtn"
+                Click="OrdersBtn_Click"
+                Content="Заказы" 
+                Height="40"
+                HorizontalAlignment="Stretch"/>
+            <Button
+                Name="WarehouseBtn"
+                Click="WarehouseBtn_Click"
+                Content="Склады" 
+                Height="40"
+                HorizontalAlignment="Stretch"/>
+            <Button
+                Name="AddProductsBtn"
+                Click="AddProductsBtn_Click"
+                Content="Добавить Продукт" 
+                Height="40"
+                HorizontalAlignment="Stretch"/>
+
+        </StackPanel>
+        <Button 
+            Name="CloseBtn"
+            Content="Выйти"
+            Grid.Row="1"
+            Grid.Column="1"
+            VerticalAlignment="Bottom"
+            Click="CloseBtn_Click"
+            Background="#8b5634"
+            Height="40"
+            HorizontalAlignment="Stretch"/>
+
+        <Border Grid.Row="1" Grid.Column="0" Background="#e6d7c4"/>
+
+        <ContentControl
+            Name="userControl"
+            Grid.Row="1"
+            Grid.Column="0"/>
+
+    </Grid>
+</Window>
